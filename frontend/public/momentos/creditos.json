@@ -1,0 +1,51 @@
+{
+ "enfoque-electronico": {
+  "archivo": "enfoque-electronico.jpg",
+  "titulo": "Backlit keyboard.jpg",
+  "autor": "Colin",
+  "licencia": "CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg"
+ },
+ "calma-profunda": {
+  "archivo": "calma-profunda.jpg",
+  "titulo": "Enjoying fishing at sunrise.jpg",
+  "autor": "Vanja Kovac",
+  "licencia": "CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Enjoying_fishing_at_sunrise.jpg"
+ },
+ "melancolia-acustica": {
+  "archivo": "melancolia-acustica.jpg",
+  "titulo": "Rain drops on window 03 ies.jpg",
+  "autor": "Frank Vincentz",
+  "licencia": "CC BY-SA 3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Rain_drops_on_window_03_ies.jpg"
+ },
+ "palabra-hablada": {
+  "archivo": "palabra-hablada.jpg",
+  "titulo": "2013-09-28 Jena Waiting 2 (10001985445).jpg",
+  "autor": "Carsten Stiller",
+  "licencia": "CC BY 2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:2013-09-28_Jena_Waiting_2_(10001985445).jpg"
+ },
+ "en-vivo": {
+  "archivo": "en-vivo.jpg",
+  "titulo": "Enjoying the concert (Unsplash).jpg",
+  "autor": "Melissa Askew teamaskew",
+  "licencia": "CC0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Enjoying_the_concert_(Unsplash).jpg"
+ },
+ "intensidad": {
+  "archivo": "intensidad.jpg",
+  "titulo": "Lace Up Boxing Gloves.jpg",
+  "autor": "Danielaarceo123",
+  "licencia": "CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Lace_Up_Boxing_Gloves.jpg"
+ },
+ "fiesta": {
+  "archivo": "fiesta.jpg",
+  "titulo": "Party all night.jpg",
+  "autor": "Irtiza Haider",
+  "licencia": "CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Party_all_night.jpg"
+ }
+}

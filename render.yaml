@@ -1,0 +1,10 @@
+# Blueprint de Render: New → Blueprint → elegir este repositorio.
+services:
+  - type: web
+    name: momento
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/salud
+    autoDeploy: true

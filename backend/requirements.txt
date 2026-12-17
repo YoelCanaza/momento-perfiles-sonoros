@@ -1,0 +1,8 @@
+# Backend de Momento (FastAPI). scikit-learn debe coincidir con la versión que exportó el joblib.
+fastapi==0.168.1
+uvicorn[standard]==0.58.0
+pydantic==2.14.4
+scikit-learn==1.10.0
+numpy==2.5.5
+pandas==3.1.2
+joblib==1.6.0

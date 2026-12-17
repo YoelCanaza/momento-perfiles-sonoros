@@ -1,0 +1,26 @@
+# Dependencias y compilados (Render los genera con el Dockerfile)
+node_modules/
+dist/
+dist-ssr/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Entorno y secretos
+.env
+.env.*
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor y sistema
+.vscode/
+.idea/
+.DS_Store
+*.sw?
+
+# Plantilla de Vite sin información del proyecto
+frontend/README.md
